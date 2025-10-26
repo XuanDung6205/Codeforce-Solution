@@ -1,0 +1,16 @@
+#include <stdio.h>
+#include <string.h>
+
+int main(){
+	int n;
+	scanf("%d",&n);
+	char s[n+1];
+	scanf("%s",s);
+	for(int i=0;i<n-1;i++){
+		if(s[i]>s[i+1]){
+			printf("YES\n%d %d",i+1,i+2);
+			return 0;
+		}
+	}
+	printf("NO");
+}
